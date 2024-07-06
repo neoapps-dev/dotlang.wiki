@@ -76,12 +76,9 @@ dotschedule "Command" "Time";
 ```
 ![image](https://github.com/neoapps-dev/dotlang/assets/158327205/3abf287f-822f-4603-b322-96a700a469f2)
 
-## Logging for every command
-yep, and it works!
+## Get Current OS
 ```powershell
-dotlog_on;
+$currentOS = Get-OS;
+printTxt("You're running a $currentOS machine!"); # 'windows' for Windows, 'mac' for MacOS, 'gnu' for GNU/Linux
 ```
-and to turn it off,
-```powershell
-dotlog_off;
-```
+![image](https://github.com/neoapps-dev/dotlang/assets/158327205/027b69ef-4404-4975-94a0-456a67bd2950)
