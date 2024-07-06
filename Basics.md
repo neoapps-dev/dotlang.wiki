@@ -15,7 +15,7 @@ The first thing you have to do is create a new project, to do so:
 
 4- now open `main.dot` in any of your favourite code editors (e.g. VS Code, Notepad++, etc.)
 
-5- you're gonna see the first line `Import-Module .\addons.ps1`, do NOT touch it, this will import dotlang.
+5- you're gonna see the first line `Import-Module .\dot.ps1`, do NOT touch it, this will import dotlang.
 
 6- you're now ready to learn the basics!!
 
