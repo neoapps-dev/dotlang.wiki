@@ -82,3 +82,14 @@ $currentOS = Get-OS;
 printTxt("You're running a $currentOS machine!"); # 'windows' for Windows, 'mac' for MacOS, 'gnu' for GNU/Linux
 ```
 ![image](https://github.com/neoapps-dev/dotlang/assets/158327205/027b69ef-4404-4975-94a0-456a67bd2950)
+
+## Amazing TUIs
+hello TUIs dev. it's now MUCH easier to make TUIs with `dotlang`!
+here's an example:
+```powershell
+$inp = dotui "What do you use?" "Windows","GNU/Linux","MacOS";
+printTxt You've choosen the input $($inp+1);
+```
+
+Usage:
+dotui "Title" "Input 0","Input 1","Input 3", etc...
