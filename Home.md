@@ -1,1 +1,7 @@
-Welcome to the dotlang wiki!
+# dotlang wiki
+
+Hi and welcome to the official **dotlang** wiki!
+
+
+## Pages
+Basic Commands
