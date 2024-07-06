@@ -1,0 +1,69 @@
+# Advanced Commands
+woah! you made it here!
+alright let's start.
+
+## Imports
+as you've learned in the basics,
+`Import-Module` is the default powershell cmdlet to import functions and variables from other scripts,
+to that in dotlang, simply:
+```powershell
+import ".\anotherfile.ps1";
+# or,
+import(".\anotherfile.ps1");
+```
+simple ain't it?
+
+## Encrypting and Decrypting data
+yeah, we have this in dotlang :)
+```powershell
+$key = dotaes;
+$key;
+$unencryptedString = "blahblahblah";
+# Encrypting
+$encryptedString = EncryptData $key $unencryptedString;
+# Decrypting
+$backToPlainText = DecryptData $key $encryptedString;
+```
+
+## Asynchronous Command Execution
+for short, `async`!
+very easy,
+To make an async job:
+```powershell
+$jobID = dotasync("Long_Running_Command");
+function isCompleted {
+if (dotasync_check($jobID)) {
+printTxt("Job Finished!");
+printTxt("Job Returned:");
+dotasync_get($jobID);
+} else {
+isCompleted
+}
+}
+isCompleted
+```
+Output:
+![image](https://github.com/neoapps-dev/dotlang/assets/158327205/26f0a14f-130c-478c-855a-6c6cabae6a7c)
+
+that was pretty advanced, ain't it?
+
+## Executing Commands on an other PC
+yeah.. it doesn't support dotlang commands, only powershell (sorry)..
+```powershell
+dotremote "ComputerName or Addres" "Powershell command";
+```
+
+## Monitoring Processes
+```powershell
+MonitorProcess "ProccessName" {
+# action on proccess start goes here
+};
+```
+
+## Run As Admin/User
+```powershell
+Invoke-InContext Admin "Write-Host hii" # run command as admin in another window
+Invoke-InContext User "Write-Host hii" # run command as a user (not admin)
+```
+Output:
+![image](https://github.com/neoapps-dev/dotlang/assets/158327205/410f7c5b-5e08-4e20-855c-bda8f6559a59)
