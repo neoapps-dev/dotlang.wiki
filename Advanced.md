@@ -51,7 +51,7 @@ that was pretty advanced, ain't it?
 ## Executing Commands on an other PC
 yeah.. it doesn't support dotlang commands, only powershell (sorry)..
 ```powershell
-dotremote "ComputerName or Addres" "Powershell command";
+dotremote "ComputerName or Address" "Powershell command";
 ```
 
 ## Monitoring Processes
