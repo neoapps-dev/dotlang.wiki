@@ -4,12 +4,19 @@ Of course, every language starts with the basics.
 The first thing you have to do is create a new project, to do so:
 
 ## Creating your first project.
+
 1- Make a folder anywhere after installing dotlang
+
 2- Open the terminal in that folder you have created
+
 3- type in: `dot new` and output should be:
+
 ![image](https://github.com/neoapps-dev/dotlang/assets/158327205/8e2e5336-b7cf-4990-9104-21731815f514)
+
 4- now open `main.dot` in any of your favorite code editors (e.g. VS Code, Notepad++, etc.)
+
 5- you're gonna see the first line `Import-Module .\addons.ps1`, do NOT touch it, this will import dotlang.
+
 6- you're now ready to learn the basics!!
 
 # Basic Commands
