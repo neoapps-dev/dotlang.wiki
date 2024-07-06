@@ -13,7 +13,7 @@ The first thing you have to do is create a new project, to do so:
 
 ![image](https://github.com/neoapps-dev/dotlang/assets/158327205/8e2e5336-b7cf-4990-9104-21731815f514)
 
-4- now open `main.dot` in any of your favorite code editors (e.g. VS Code, Notepad++, etc.)
+4- now open `main.dot` in any of your favourite code editors (e.g. VS Code, Notepad++, etc.)
 
 5- you're gonna see the first line `Import-Module .\addons.ps1`, do NOT touch it, this will import dotlang.
 
