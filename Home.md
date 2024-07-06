@@ -4,4 +4,4 @@ Hi and welcome to the official **dotlang** wiki!
 
 
 ## Pages
-[Basics](/Basics)
+[Basics](/neoapps-dev/dotlang/wiki/Basics)
