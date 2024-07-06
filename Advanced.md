@@ -68,3 +68,20 @@ Invoke-InContext User "Write-Host hii" # run command as a user (not admin)
 ```
 Output:
 ![image](https://github.com/neoapps-dev/dotlang/assets/158327205/410f7c5b-5e08-4e20-855c-bda8f6559a59)
+
+## Schedule commands
+yep. and it's easy.
+```powershell
+dotschedule "Command" "Time";
+```
+![image](https://github.com/neoapps-dev/dotlang/assets/158327205/3abf287f-822f-4603-b322-96a700a469f2)
+
+## Logging for every command
+yep, and it works!
+```powershell
+dotlog_on;
+```
+and to turn it off,
+```powershell
+dotlog_off;
+```
