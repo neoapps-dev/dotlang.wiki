@@ -88,8 +88,11 @@ hello TUIs dev. it's now MUCH easier to make TUIs with `dotlang`!
 here's an example:
 ```powershell
 $inp = dotui "What do you use?" "Windows","GNU/Linux","MacOS";
-printTxt You've choosen the input $($inp+1);
+printTxt("You've choosen the input $($inp+1)");
 ```
 
 Usage:
 dotui "Title" "Input 0","Input 1","Input 3", etc...
+
+Result:
+![image](https://github.com/user-attachments/assets/4a587fe8-2e08-4151-83ce-2ab7dae0797b)
